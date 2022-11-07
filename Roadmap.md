@@ -1,5 +1,4 @@
-# 🎯Roadmap
-
+# 🎯
 There's a lot of remaining work to get to the first release, these are in order of priority / development. As always I hope to overcome procrastination and get all this shit done:
 
 - [x] Update dependencies and code for python 3.10.
